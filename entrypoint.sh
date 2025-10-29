@@ -136,8 +136,8 @@ wal_log_hints = on
 shared_preload_libraries = 'repmgr'
 
 # Security & Audit Logging
-log_connections = on
-log_disconnections = on
+log_connections = off
+log_disconnections = off
 log_line_prefix = '%t [%p]: user=%u,db=%d,app=%a,client=%h '
 log_statement = 'ddl'
 log_min_duration_statement = 1000
